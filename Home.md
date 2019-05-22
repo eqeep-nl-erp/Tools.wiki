@@ -1,7 +1,7 @@
 # Introduction
 Hi and welcome to these supporting pages. With GitHub Eqeep likes to get a grip on the software that we prepare for our selves as well as for customers. There are repositories for customers as well as for various other general parts (such as Tools which could be of help at all customer sites).
 
-# [FAQ](https://github.com/eqeep-nl-erp/Tools/wiki/FAQ)
+# FAQ
 As GitHub might be new to you or you just want to know in what way Eqeep wants a specific implementation to be done, look in the [[Frequent Asked Questions|FAQ]] overview.
 
 # Language used
